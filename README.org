@@ -121,10 +121,10 @@ These packages are built based on the latest development source code. So it may 
 #+caption: Emacs 32.0.50 HEAD of Master branch (*with* NativeComp)
 | Version | Chip  | macOS          | :link:    |       Date | md5                              |
 |---------+-------+----------------+-----------+------------+----------------------------------|
-| 32.0.50 | Apple | Tahoe or later | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc.pkg][:package:]] | 2026-11-21 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc.md5][fa26cac4a97d323290a38856167fe142]] |
-| 32.0.50 | Apple | Sequoia (15)   | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc-15.pkg][:package:]] | 2026-11-21 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc-15.md5][a63096a8583efd864168353150570c10]] |
-| 32.0.50 | Intel | Tahoe or later | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc.pkg][:package:]] | 2026-11-21 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc.md5][15bbba6b6f8d4a16fcd89f89c5611d63]] |
-| 32.0.50 | Intel | Sequoia (15)   | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc-15.pkg][:package:]] | 2026-11-21 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc-15.md5][5b462df370e0a4162a613ee385e14f30]] |
+| 32.0.50 | Apple | Tahoe or later | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc.pkg][:package:]] | 2026-11-28 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc.md5][41b90667775aef100a9baae9d912828b]] |
+| 32.0.50 | Apple | Sequoia (15)   | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc-15.pkg][:package:]] | 2026-11-28 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_apple_nc-15.md5][2ab1ad2dfacbbba0922f7bed0792ddbd]] |
+| 32.0.50 | Intel | Tahoe or later | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc.pkg][:package:]] | 2026-11-28 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc.md5][28877fd1cb11f9261dab74c91a6e910b]] |
+| 32.0.50 | Intel | Sequoia (15)   | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc-15.pkg][:package:]] | 2026-11-28 | [[https://pxaka.tokyo/emacs/pkg/emacs-head_intel_nc-15.md5][2b5a52808560e7fff731ee704d088085]] |
 
 #+begin_quote
 [!IMPORTANT]
